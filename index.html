@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jira Test123 Spotter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <h1 class="title">Jira Spotter to Spot Related Issues</h1>
+
+        <div class="chat-box" id="chat-box">
+            {% for item in history %}
+                <div class="chat-message">{{ item|safe }}</div>
+            {% endfor %}
+        </div>
+
+        <form method="post" class="chat-form">
+            <input type="text" name="query" placeholder="Ask me about Jira issues..." required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <script>
+        // Auto-scroll chat to bottom
+        const chatBox = document.getElementById("chat-box");
+        chatBox.scrollTop = chatBox.scrollHeight;
+    </script>
+</body>
+</html>

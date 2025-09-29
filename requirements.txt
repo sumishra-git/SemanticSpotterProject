@@ -1,0 +1,12 @@
+flask==2.3.3
+numpy==1.26.4
+pandas==2.0.3
+openai==1.82.0
+openpyxl==3.1.2
+
+# Vector DB
+chromadb==0.5.3
+
+# LLM tooling
+langchain==0.0.303
+torch>=2.2
